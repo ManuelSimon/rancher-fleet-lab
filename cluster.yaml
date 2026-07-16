@@ -1,0 +1,8 @@
+apiVersion: provisioning.cattle.io/v1
+kind: Cluster
+metadata:
+  name: fleet-lab-cluster
+  namespace: fleet-default
+spec:
+  kubernetesVersion: v1.33.13+rke2r1
+  rkeConfig: {}

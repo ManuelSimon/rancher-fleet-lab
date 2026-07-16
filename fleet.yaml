@@ -1,0 +1,6 @@
+defaultNamespace: fleet-default
+targetCustomizations:
+  - name: local-cluster
+    clusterSelector:
+      matchLabels:
+        fleet.cattle.io/local: "true"
